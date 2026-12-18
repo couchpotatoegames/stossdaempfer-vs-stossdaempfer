@@ -694,55 +694,19 @@
 (() => {
   "use strict";
 
-  // --- Public-Gate (nur auf öffentlichem Hosting aktiv) ---
-  const PUBLIC_ACCESS_TOKEN = "rBs3Z6CVX3uK6svJAuup77rm";
-  const TEST_MODE_TOKEN = "MC-TEST-7Q9vK2mX4pL8";
+  // Test-Modus (optional per ?test=1), keine QR/Token-Sperre.
   const TEST_MODE = { enabled: false, seasonEnabled: false };
-  (function publicGate() {
-    const host = location.hostname || "";
-    const isLoopback = host === "localhost" || host === "127.0.0.1" || host === "::1";
-    const isLocal =
-      location.protocol === "file:" ||
-      isLoopback ||
-      /^10\./.test(host) || /^192\.168\./.test(host) || /^172\.(1[6-9]|2\d|3[0-1])\./.test(host) ||
-      host.endsWith(".local");
+  (function testModeInit() {
     const params = new URLSearchParams(location.search);
     const hash = new URLSearchParams((location.hash || "").replace(/^#/, ""));
-    const token = params.get("t") || hash.get("t") || "";
     const testParam = params.get("test") || hash.get("test") || "";
-    const isTestToken = token === TEST_MODE_TOKEN || testParam === "1" || sessionStorage.getItem("mc_test_mode") === "1";
-    if (!isLocal) {
-      try { sessionStorage.removeItem("mc_access_token"); } catch (e) {}
-      const gate = document.getElementById("gate");
-      const wrap = document.getElementById("appWrap");
-      const msg = document.getElementById("gateMsg");
-      const isMobile = (navigator.maxTouchPoints > 0 && Math.min(screen.width, screen.height) <= 900)
-        || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
-
-      if (token !== PUBLIC_ACCESS_TOKEN && !isTestToken) {
-        if (wrap) wrap.style.display = "none";
-        if (msg) msg.textContent = "Zugriff nur per QR-Code. Bitte scanne den QR-Code, um die App zu öffnen.";
-        if (gate) gate.style.display = "block";
-        throw new Error("Stossdaempfer: access token required");
-      }
-      if (!isMobile && !isTestToken) {
-        if (wrap) wrap.style.display = "none";
-        if (msg) msg.textContent = "Stoßdämpfer vs. Stoßdämpfer ist hier nur auf dem Smartphone verfügbar. Bitte öffne den QR-Code mit deinem Handy.";
-        if (gate) gate.style.display = "block";
-        throw new Error("Stossdaempfer: mobile only");
-      }
-      // Kein Speichern des Tokens: Reload soll nicht ohne QR/Token funktionieren.
-      const qrLink = document.querySelector('a[href="qr.html"]');
-      if (qrLink) qrLink.style.display = "none";
-    }
-    if (isTestToken) {
+    const isTest = testParam === "1" || sessionStorage.getItem("mc_test_mode") === "1";
+    if (isTest) {
       TEST_MODE.enabled = true;
       sessionStorage.setItem("mc_test_mode", "1");
     }
-    // Token/Test-Param aus der Adresszeile entfernen (Reload ohne QR damit ungültig)
-    if (params.has("t") || hash.has("t") || params.has("test") || hash.has("test")) {
+    if (params.has("test") || hash.has("test")) {
       const clean = new URL(location.href);
-      clean.searchParams.delete("t");
       clean.searchParams.delete("test");
       clean.hash = "";
       history.replaceState(null, "", clean.pathname + clean.search + clean.hash);

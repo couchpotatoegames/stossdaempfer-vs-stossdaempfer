@@ -1,9 +1,9 @@
 # MightyCats – Arbeitsnotizen
 
 ## Online/Hosting
-- Live (GitHub Pages): https://couchpotatoegames.github.io/MightyCats/?t=rBs3Z6CVX3uK6svJAuup77rm
-- Anleitung: https://couchpotatoegames.github.io/MightyCats/anleitung.html
-- Public-Gate: nur auf öffentlichem Host aktiv (nicht lokal/Pi). Token in URL (`?t=...`), nur Smartphone. Clientseitige Schranke (Testphase/Impressum).
+- Live (GitHub Pages): https://couchpotatoegames.github.io/stossdaempfer-vs-stossdaempfer/
+- Anleitung: https://couchpotatoegames.github.io/stossdaempfer-vs-stossdaempfer/anleitung.html
+- Kein Public-Gate/Token mehr (frei zugänglich).
 - Update-/Zeit-API/Captive Portal: nur mit `serve_dual.py` (Pi/lokal), nicht auf statischem Hosting. Update-UI in App nur sichtbar wenn `/api/update/status` erreichbar ist.
 
 ## Lokaler Start
