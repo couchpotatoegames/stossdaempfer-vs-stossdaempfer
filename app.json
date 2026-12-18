@@ -1,0 +1,9 @@
+{
+  "id": "stossdaempfer-vs-stossdaempfer",
+  "name": "Stoßdämpfer vs. Stoßdämpfer",
+  "version": "0.2.3",
+  "type": "web-static",
+  "entry": "index.html",
+  "description": "Kämpfe mit lustigen Katzen gegeneinander. 3-6 Spieler empfohlen.",
+  "icon": "🐱"
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stoßdämpfer vs. Stoßdämpfer – Anleitung</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Trebuchet MS','Baloo 2',system-ui,-apple-system,sans-serif;background:#fff7ef;color:#3f3346;line-height:1.45;padding:20px}
+    .wrap{max-width:760px;margin:0 auto}
+    .card{background:#fff;border:1px solid #ffe7d6;border-radius:20px;padding:20px 18px;margin:14px 0;box-shadow:0 10px 28px -22px rgba(90,50,70,.35)}
+    h1{margin:0 0 6px;font-size:2rem;color:#ff6f95}
+    h2{margin:0 0 10px;font-size:1.15rem;color:#5b4966}
+    h3{margin:12px 0 6px;font-size:1rem;color:#5b4966}
+    p{margin:8px 0}
+    ul,ol{margin:8px 0 0 20px;padding:0}
+    li{margin:6px 0}
+    .big{font-size:1.05rem}
+    .grid{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+    .opt{background:#fffaf7;border:1px solid #ffdccc;border-radius:14px;padding:14px}
+    .tag{display:inline-block;background:#ffe8f1;color:#8a4f67;font-weight:700;font-size:.78rem;padding:3px 8px;border-radius:999px;margin-bottom:6px}
+    code,kbd{background:#f7f1f8;border:1px solid #ecdceb;border-radius:6px;padding:1px 6px;font-size:.95em}
+    .warn{background:#fff6e6;border:1px solid #f2dfb8;border-radius:12px;padding:10px 12px}
+    .ok{background:#f2fbf5;border:1px solid #cfe9d7;border-radius:12px;padding:10px 12px}
+    .tip{background:#f7f3ff;border:1px solid #e6d8f7;border-radius:12px;padding:10px 12px}
+    a{color:#8f5fb0}
+    .toplinks{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0}
+    .btn{display:inline-block;background:linear-gradient(120deg,#ff7fa8,#ffa470);color:#fff;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:12px}
+    .btn.ghost{background:#fff;color:#6d5d78;border:2px solid #ffe3ee}
+    .small{font-size:.88rem;color:#7a6d84}
+    .bars{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin:10px 0}
+    .bar-card{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:120px}
+    .bar-plaque{width:120px;height:44px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.78rem;letter-spacing:.4px;box-shadow:0 6px 14px -8px rgba(0,0,0,.35), inset 0 2px 3px rgba(255,255,255,.7), inset 0 -4px 8px rgba(0,0,0,.12);position:relative}
+    .bar-plaque::before{content:"";position:absolute;inset:4px;border-radius:5px;border:1px solid rgba(255,255,255,.45);pointer-events:none}
+    .bar-plaque.gold{background:linear-gradient(160deg,#fff6bf 0%,#f2cf63 35%,#d8a93a 60%,#f6df8a 100%);color:#6b4a00;border:1px solid #c99a2e}
+    .bar-plaque.silver{background:linear-gradient(160deg,#f7f9fc 0%,#d8dfe9 35%,#b6c2d1 60%,#e8edf4 100%);color:#44576b;border:1px solid #aab6c6}
+    .bar-label{font-size:.8rem;color:#6f607a;text-align:center}
+    .stat-list{display:grid;grid-template-columns:1fr;gap:6px;margin:8px 0}
+    @media(min-width:560px){.stat-list{grid-template-columns:1fr 1fr}}
+    .stat-pill{background:#fffaf7;border:1px solid #f0e2da;border-radius:10px;padding:8px 10px}
+    .stat-pill b{color:#5b4966}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1><span style="color:#ff6f95;">Stoßdämpfer vs. Stoßdämpfer</span> <svg style="width:1em;height:1em;vertical-align:-0.1em;display:inline-block" viewBox="0 0 24 24" aria-hidden="true"><g fill="#ff8fb1"><ellipse cx="7.2" cy="7.8" rx="2.5" ry="3"/><ellipse cx="12" cy="6.2" rx="2.6" ry="3.2"/><ellipse cx="16.8" cy="7.8" rx="2.5" ry="3"/><ellipse cx="4.4" cy="13" rx="2" ry="2.4" transform="rotate(-28 4.4 13)"/><ellipse cx="19.6" cy="13" rx="2" ry="2.4" transform="rotate(28 19.6 13)"/><path d="M12 11.2c3.3 0 5.9 2.4 5.9 5.1 0 2.2-1.6 3.4-3.6 3.4-.9 0-1.6-.3-2.3-.3-.7 0-1.4.3-2.3.3-2 0-3.6-1.2-3.6-3.4 0-2.7 2.6-5.1 5.9-5.1z"/></g></svg> <span style="font-size:.7em;color:#8a7a96;font-weight:700;">Anleitung</span></h1>
+      <p class="big">Stoßdämpfer vs. Stoßdämpfer ist ein Trumpf-Karten-Spiel im Browser. Erzeuge zufällige Stoßdämpfer, vergleiche Werte und spiele das Trumpf-Spiel – am besten auf dem Smartphone.</p>
+      <div class="toplinks">
+        <a class="btn" href="./">Zum Spiel</a>
+      </div>
+    </div>
+
+    <div class="card" id="spielen">
+      <h2>Spielen &amp; Programm</h2>
+
+      <h3>Schnellstart (App)</h3>
+      <ul>
+        <li>Modellname, Einsatzjahre, Bauart und Einsatzprofil eingeben und <b>„Stoßdämpfer generieren“</b> tippen.</li>
+        <li>Oder einfach <b>„Zufalls-Dämpfer“</b> / im Spielmodus <b>„nächster Dämpfer“</b> für eine neue Zufallskarte.</li>
+        <li>Auf den Dämpfer tippen/prüfen = Hydraulik-Geräusch.</li>
+        <li>Mit <b>Spielmodus</b> siehst du den Stoßdämpfer als große Spielkarte (Werte und Fähigkeit auf der Karte).</li>
+      </ul>
+
+      <h3>Werte, Status &amp; Spezialfähigkeiten</h3>
+      <div class="stat-list">
+        <div class="stat-pill"><b>Gewicht (kg)</b><br><span class="small">Möglicher Wert: ca. 0,6–12 kg. Hohes Gewicht begrenzt das Tempo – dann darf der Stoßdämpfer mit hohem Gewicht <b>nicht angreifen</b>, nur verteidigen.</span></div>
+        <div class="stat-pill"><b>Tempo</b><br><span class="small">Möglicher Wert: ca. 0–10 (je nach Status/Bonus auch höher). Bei hohem Gewicht kann das Tempo begrenzt sein.</span></div>
+        <div class="stat-pill"><b>Ausdauer</b><br><span class="small">Möglicher Wert: ca. 1–10 (je nach Status/Bonus auch höher).</span></div>
+        <div class="stat-pill"><b>Stärke</b><br><span class="small">Möglicher Wert: ca. 1–10 (je nach Status/Bonus auch höher).</span></div>
+      </div>
+
+      <p><b>Status (selten):</b> Manche Stoßdämpfer sind besonders wertvoll. Der Status ist im Spiel geheim. <b>Silber</b> multipliziert die Basiswerte mit <b>×1,2</b>, <b>Gold</b> mit <b>×1,5</b> (vor SF-Bonus). Der Multiplikator wird nicht auf der Plakette angezeigt.</p>
+      <div class="bars" aria-label="Status-Plaketten">
+        <div class="bar-card">
+          <div class="bar-plaque silver">★ SILBER</div>
+          <div class="bar-label">Silber-Barren<br><span class="small">silberner Status · ×1,2</span></div>
+        </div>
+        <div class="bar-card">
+          <div class="bar-plaque gold">★ GOLD</div>
+          <div class="bar-label">Gold-Barren<br><span class="small">goldener Status · ×1,5</span></div>
+        </div>
+      </div>
+
+      <p><b>Spezialfähigkeiten:</b> Jeder Stoßdämpfer kann eine besondere Fähigkeit haben. Spezialfähigkeiten können im Spiel freiwillig eingesetzt werden – <b>Ausnahme: <i>Verfressen</i> muss angewendet werden</b>. Bei der <i>Niveauregulierung</i> entscheidet der Spieler selbst: alle Stoßdämpfer (auch den eigenen) neu würfeln lassen oder mit dem aktuellen Dämpfer spielen.</p>
+      <ul>
+        <li><b>Power-Pfote:</b> Stärke +3.</li>
+        <li><b>Super-Schnurren:</b> Ausdauer +2.</li>
+        <li><b>Straßenweisheit:</b> Alle Gegner haben sofort weniger Stärke (−2 bis −4).</li>
+        <li><b>Ninja-Sprung:</b> Ausweichen, danach neuer Angriff mit Stärke +3.</li>
+        <li><b>Turbo-Zoomies:</b> Bei Stich: selbst neu angreifen.</li>
+        <li><b>Ausweichen:</b> Weicht aus und greift dann selbst an.</li>
+        <li><b>Standhaft:</b> Ein Angriff mit Stärke geht ins Leere.</li>
+        <li><b>Unfairer Angriff:</b> Stärke +2 bis +4.</li>
+        <li><b>Guter Stoffwechsel:</b> Tempo +1 bis +3.</li>
+        <li><b>Chaos-Sprung:</b> Stärke +2 oder Tempo +3 oder Ausdauer +1.</li>
+        <li><b>Verfressen:</b> Alle anderen Stoßdämpfer verlieren (Totalschaden). <b>(Pflicht)</b></li>
+        <li><b>Niveauregulierung:</b> Reset optional – du kannst alle Stoßdämpfer (auch deinen) neu würfeln lassen oder mit dem aktuellen Dämpfer spielen.</li>
+        <li><b>Kacke-Attacke</b> (selten, dreckige Stoßdämpfer): Gegner flieht! Nur Flucht/Tempo-Vergleich zählt (Tempo).</li>
+      </ul>
+
+      <p><b>Goldhalsband (selten):</b> Ersetzt die Spezialfähigkeit. Fähigkeit „Bestechung“: Besteche eine Stoßdämpfer aus der Spielrunde – die genannte Stoßdämpfer spielt in der aktuellen Runde nicht mit. Funktioniert nur bei 3+ Mitspielern (bei 2 Mitspielern ohne Wirkung).</p>
+
+      <p><b>Nietzsche-Stoßdämpfer (selten):</b> Eine besondere Stoßdämpfer. Sie hat keine schlechten Werte bis auf einen. <b>Kein Werte-Bonus</b>, aber <b>Gold/Silber</b> ist möglich. Regeltext (wie eine Spezialfähigkeit angezeigt): <i>„Hinterfragt alles: Alle legen ihre Werte offen. Diskutiert, wer anhand aller Werte gewinnt (alle Möglichkeiten durchgehen).“</i></p>
+
+      <p><b>Dreckig &amp; verwahrlost (Sauberkeit):</b> Sauberkeit reicht von sauber bis <b>verwahrlost</b> (höchste Stufe nach dreckig). Das sieht man der Stoßdämpfer an (mehr Flecken/zerzaustes Fell).</p>
+      <p><b>Stinkt</b> (💨, nur bei dreckigen/verwahrlosten Stoßdämpfern): <b>ersetzt die Spezialfähigkeit</b> (nicht bei Goldhalsband, nicht bei „weniger sauber“). Wirkung: Alle Stoßdämpfern mit Ausdauer &lt; 5 scheiden aus. Bei verwahrlosten Stoßdämpfern häufiger. Im Bild durch Comic-Stinklinien sichtbar.</p>
+
+      <h3>Spielregeln (Trumpf-Spiel, 1 gegen alle)</h3>
+      <ol>
+        <li><b>Benötigt:</b> Block und Stift (für die Strichliste).</li>
+        <li><b>Aufbau:</b> 3 Sets à 4 Runden. Eine Runde besteht aus 4 Fights. Die Punkte pro gewonnenen Fight werden als Strichliste auf einem Block notiert.</li>
+        <li><b>Spielstart (Startspieler ermitteln):</b> Beim Start wird eine Zahl von 1–100 gewürfelt. Jeder würfelt – der höchste Wert beginnt. Bei Gleichstand (gleicher höchster Wert) wird neu gewürfelt. Dann mit „Spiel beginnen“ starten.</li>
+        <li><b>Pro Fight:</b> Jeder Spieler erzeugt eine <b>Zufalls-Dämpfer</b>. Der Stand wird im Spielmodus links oben auf der Karte angezeigt (F/G/S).</li>
+        <li><b>Vorstellen:</b> Jeder Spieler stellt seine Stoßdämpfer vor (Beschreibung vorlesen). <b>Geheim bleiben:</b> Werte, Gold/Silber-Status und Spezialfähigkeiten. <span class="small"><b>Taktik-Hinweis:</b> Die Beschreibung kann Hinweise auf Werte geben (z. B. Alter, Wesen, Größe/Eindruck) – genau hinhören ist Teil des Spiels.</span></li>
+        <li><b>Ansage:</b> Der Startspieler wählt einen Wert und sagt ihn an (z. B. „Tempo 7“). Alle anderen nennen ihren entsprechenden Wert. Der höchste Wert gewinnt den Fight. <b>Ausnahme:</b> Stoßdämpfern, deren Tempo durch Gewicht begrenzt ist („Gewicht begrenzt Tempo“), dürfen mit <b>Gewicht nicht angreifen</b> – nur verteidigen.</li>
+        <li><b>Stich (Gleichstand):</b> Haben mehrere den gleichen höchsten Wert, sagen diese „Stich“. <b>Der ursprüngliche Ansager darf nicht „Stich“ sagen</b> (kein „Tempo 6 – Stich“). Nur die Spieler im Stich spielen weiter. Wer bei einem Stich zuerst „Stich“ gesagt hat, sagt den nächsten Wert an (z. B. „Gewicht 6 kg“). Bei mehreren Stichen hintereinander genauso.</li>
+        <li><b>Kein eindeutiger Sieger:</b> Lässt sich auch beim letzten möglichen Wert kein Gewinner ermitteln, wird der Fight nicht gewertet.</li>
+        <li><b>Nächster Fight:</b> Der Gewinner des Fights sagt beim nächsten Fight an. Alle erzeugen eine neue Zufalls-Dämpfer.</li>
+        <li><b>Nach jeder Runde:</b> Es wird eine Zwischen-Seite angezeigt. Der Spieler mit den wenigsten Punkten beginnt die nächste Runde. Mit „Nächste Runde“ weiter.</li>
+        <li><b>Match-Ende:</b> Nach der letzten Runde des letzten Sets ist das Match beendet. Mit „Neues Spiel“ kann ein neues Match gestartet werden.</li>
+        <li><b>Spezialfähigkeiten:</b> Können freiwillig eingesetzt werden. <b>Ausnahme:</b> <i>Verfressen</i> muss angewendet werden. <b>Weltraumkatze:</b> optional – der Spieler entscheidet, ob alle Stoßdämpfern (auch die eigene) neu gewürfelt werden oder ob er mit der aktuellen Weltraumkatze spielt. <b>Stinkt</b> (nur bei dreckigen/verwahrlosten Stoßdämpfern, ersetzt Spezialfähigkeit, nicht bei Goldhalsband): alle Stoßdämpfern mit Ausdauer &lt; 5 scheiden aus.</li>
+      </ol>
+
+      <h3>Spielkarte &amp; Zähler (Legende)</h3>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start;margin:10px 0;">
+        <div style="position:relative;width:220px;max-width:100%;border:3px solid #efc75e;border-radius:16px;background:linear-gradient(180deg,#fffdf5,#fff3d4);padding:10px 10px 10px 10px;box-shadow:0 0 0 3px rgba(255,214,120,.28), 0 0 22px rgba(255,200,80,.22), 0 8px 20px -12px rgba(140,100,30,.35);">
+          <div style="position:absolute;top:8px;right:8px;background:#fff;border:1px solid #d7deea;border-radius:999px;padding:4px 8px;font-size:.62rem;font-weight:800;color:#5b4a68;z-index:2;">nächste Stoßdämpfer ✦</div>
+          <div style="position:absolute;top:8px;left:8px;background:#fff;border:1px solid #eadcf2;border-radius:10px;padding:6px 6px;font-size:.62rem;font-weight:800;color:#6a5678;line-height:1.2;z-index:2;">
+            <div><span style="color:#8a7a96">F</span> 1/4</div>
+            <div><span style="color:#8a7a96">R</span> 1/4</div>
+            <div><span style="color:#8a7a96">S</span> 1/3</div>
+          </div>
+          <div style="position:relative;height:170px;border-radius:12px;background:radial-gradient(circle at 50% 40%, #ffdce8, #fff5f8 65%);display:flex;align-items:center;justify-content:center;overflow:hidden;margin-top:26px;">
+            <img src="docs/beispiel-katze.png" alt="Beispielkatze" style="width:92%;height:92%;object-fit:contain;display:block;">
+            <div style="position:absolute;left:8px;bottom:8px;padding:5px 5px;border-radius:7px;font-size:.58rem;font-weight:900;line-height:1.05;letter-spacing:0;background:linear-gradient(160deg,#fff6bf 0%,#f2cf63 35%,#d8a93a 60%,#f6df8a 100%);color:#6b4a00;border:1px solid #c99a2e;box-shadow:0 4px 10px -6px rgba(0,0,0,.35), inset 0 2px 3px rgba(255,255,255,.75);display:flex;flex-direction:column;align-items:center;gap:1px;min-width:24px;">
+              <span style="font-size:.65rem;line-height:1;margin-bottom:2px;">★</span><span>G</span><span>O</span><span>L</span><span>D</span>
+            </div>
+          </div>
+          <div style="margin-top:8px;font-size:.72rem;color:#6f607a;line-height:1.45;">
+            <b style="color:#5b4966">Mimi</b> <span style="color:#8a7c93">(3 Jahre, Stoßdämpfer)</span><br>
+            <div style="display:grid;grid-template-columns:1fr auto;gap:2px 8px;margin-top:4px;">
+              <span>Gewicht</span><b style="color:#3f3346">4,2 kg</b>
+              <span>Tempo</span><b style="color:#3f3346">7</b>
+              <span>Ausdauer</span><b style="color:#3f3346">6</b>
+              <span>Stärke</span><b style="color:#3f3346">5</b>
+            </div>
+            <div style="margin-top:6px;font-size:.66rem;color:#7a5a2b;background:linear-gradient(120deg,#fff3c9,#ffe2ef);border:1px solid #ffdca8;border-radius:8px;padding:4px 6px;"><b>✨ Spezialfähigkeit:</b> Blitzsprung</div>
+          </div>
+        </div>
+        <div style="flex:1;min-width:220px;font-size:.9rem;">
+          <ul style="margin:0 0 0 18px;padding:0;">
+            <li><b>F</b> = Fight (1–4 pro Runde)</li>
+            <li><b>R</b> = Runde (1–4 pro Set)</li>
+            <li><b>S</b> = Set (1–3)</li>
+            <li><b>„nächste Stoßdämpfer“</b> = neue Zufalls-Dämpfer würfeln (zählt im Spielmodus den Fight weiter)</li>
+            <li><b>Zähler tippen</b> = zurücksetzen</li>
+            <li><b>Plakette im Bild (unten links)</b> = Gold/Silber-Status (geheim im Spiel)</li>
+            <li><b>Gewicht begrenzt Tempo. Gewicht nur Verteidigung.</b> Bei hohem Gewicht wird das Tempo begrenzt (Pfeil-Hinweis in der App) – die Stoßdämpfer darf mit Gewicht dann nicht angreifen, nur verteidigen.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
